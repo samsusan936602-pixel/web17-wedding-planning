@@ -1,0 +1,22 @@
+[Unit]
+Description=Dustin Velora Stripe payments API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/dustinvelora-payments
+EnvironmentFile=/etc/dustinvelora/payments.env
+ExecStart=/usr/bin/node /opt/dustinvelora-payments/server/index.mjs
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/dustinvelora-payments
+
+[Install]
+WantedBy=multi-user.target

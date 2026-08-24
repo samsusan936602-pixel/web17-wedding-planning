@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Next.js and static export artifacts
+.next/
+out/
+output/
+
+# Local tooling and generated metadata
+.playwright-cli/
+.superpowers/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local logs
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
